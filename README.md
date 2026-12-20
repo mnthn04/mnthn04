@@ -11,7 +11,6 @@
 [![Leqo](https://img.shields.io/badge/Leqo-Data_Breach_Checker-0284C7?style=for-the-badge&logo=vercel&logoColor=white)](https://leqo.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manthan-shingala-072a992bb/)
 [![Email](https://img.shields.io/badge/Email-shingalamanthan@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shingalamanthan@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-@carbon.drafts-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/carbon.drafts)
 
 </div>
 
@@ -63,18 +62,8 @@
 
 ---
 
-## 📊 GitHub Snapshot
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mnthn04&show_icons=true&theme=tokyonight&hide_border=true" alt="Manthan Shingala's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mnthn04&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</div>
-
----
-
 ## 📫 Get in Touch
 
 - **Portfolio:** [manthanshingala.vercel.app](https://manthanshingala.vercel.app)
 - **LinkedIn:** [linkedin.com/in/manthan-shingala-072a992bb](https://www.linkedin.com/in/manthan-shingala-072a992bb/)
 - **Email:** [shingalamanthan@gmail.com](mailto:shingalamanthan@gmail.com)
-- **Instagram (Visual & Motion):** [@carbon.drafts](https://www.instagram.com/carbon.drafts)
