@@ -9,6 +9,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-manthanshingala.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://manthanshingala.vercel.app)
 [![Zeapic](https://img.shields.io/badge/Zeapic-Browser_Image_Tools-DC2626?style=for-the-badge&logo=vercel&logoColor=white)](https://zeapic.vercel.app)
 [![Leqo](https://img.shields.io/badge/Leqo-Data_Breach_Checker-0284C7?style=for-the-badge&logo=vercel&logoColor=white)](https://leqo.vercel.app)
+[![IPOpedia](https://img.shields.io/badge/IPOpedia-IPO_Intelligence-D95F43?style=for-the-badge&logo=vercel&logoColor=white)](https://ipopedia.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manthan-shingala-072a992bb/)
 [![Email](https://img.shields.io/badge/Email-shingalamanthan@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shingalamanthan@gmail.com)
 
@@ -22,6 +23,7 @@
 | :--- | :--- | :--- |
 | **Zeapic** | Free, privacy-first browser image converter, compressor & resizer (HEIC/PNG/JPEG/WebP/AVIF via WebAssembly — 100% client-side, zero uploads) | [zeapic.vercel.app](https://zeapic.vercel.app) |
 | **Leqo** | Free, privacy-first email data breach & security checker (multi-provider lookup, exposed data categories, client-side password check — passwords never displayed) | [leqo.vercel.app](https://leqo.vercel.app) |
+| **IPOpedia** | Editorial primary-market intelligence across Indian Mainboard, SME (NSE Emerge & BSE SME) & International IPOs — live category subscriptions, listing gains, restated financials, anchor deals & multi-source reliability grading | [ipopedia.vercel.app](https://ipopedia.vercel.app/) |
 | **Portfolio** | Personal dual-mode (**Dev / Creative**) showcase featuring AI/ML engineering systems, web products, 3D avatar UI, photography & motion | [manthanshingala.vercel.app](https://manthanshingala.vercel.app) |
 
 ---
